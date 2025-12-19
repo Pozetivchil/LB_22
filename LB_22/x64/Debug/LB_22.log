@@ -1,0 +1,7 @@
+﻿  Source.c
+C:\Users\student\source\repos\LB_22\Source.c(78,39): warning C4047: функция: "char" отличается по уровням косвенного обращения от "char [100]"
+C:\Users\student\source\repos\LB_22\Source.c(78,39): warning C4024: create_file_and_math_func: различные типы для формального и фактического параметров 1
+C:\Users\student\source\repos\LB_22\Source.c(131,37): warning C4028: формальный параметр 1 отличается от объявления
+C:\Users\student\source\repos\LB_22\Source.c(135,18): warning C4047: функция: "const char *" отличается по уровням косвенного обращения от "char **"
+C:\Users\student\source\repos\LB_22\Source.c(135,18): warning C4024: fopen: различные типы для формального и фактического параметров 1
+  LB_22.vcxproj -> C:\Users\student\source\repos\LB_22\x64\Debug\LB_22.exe
